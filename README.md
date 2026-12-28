@@ -2,7 +2,7 @@
 <h3 align="center">FinTech Risk &amp; Operations Analyst | Ex-Tax Officer × Cross-Border Treasury × AI Automation</h3>
 <p align="center">Open to <b>Risk / AML · Data Analysis · Business Analysis (BA)</b> roles in FinTech</p>
 
-- 🔭 Currently building **OneShot** (Government IT Tender Analytics covering 3,045 winning vendors, FastAPI + dashboard) &amp; **AI Compliance Copilot** (AML alert triage &amp; Human-in-the-Loop review, backtested on Elliptic++ public data)
+- 🔭 Currently building **ProofTrail** (AML Compliance Co-Pilot — FATF/OFAC rules, CRR dynamic triage, Maker–Checker review, SHA-256 audit chain, 188 tests), **OneShot** (Corporate Due Diligence &amp; Compliance Public Data Platform, Team Leader / PM / DB), &amp; **tender-recommender** (AI extension for Government IT Tender Analytics covering 3,045 winning vendors)
 
 - 🏆 Certified **Microsoft AI Business Professional (AB-730)** &amp; **Generative AI Foundations**; currently completing an AI &amp; Big Data program (Python, SQL, ETL, Splunk, GCP)
 
